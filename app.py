@@ -129,7 +129,7 @@ def calculer_tarif():
         détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
         
     # Réduction Durée Standard (7 à 15 jours)
-    if 7<= nuits <= 15 and saison != "Hiver(du 21/11 au 21/03)":
+    if 7<= nuits <= 11 and saison != "Hiver(du 21/11 au 21/03)":
         reduction_totale =reduction_totale*0.9
         explications.append("Réduction Séjour long (7-15 jours) : -10%")
         détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
