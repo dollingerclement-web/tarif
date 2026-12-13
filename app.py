@@ -15,10 +15,8 @@ def calculer_reduction_long_sejour(nuits, saison):
         return 0  # Pas de réduction pour séjours courts
 
     # Réductions progressives et continues
-    if nuits <= 15
-        reduction = 0.10*(nuits-11)/4+0.10
-    elif nuits <= 15:
-        reduction = 0.10*(nuits-11)/4+0.10
+    if nuits <= 15:
+        reduction = 0.10*(nuits-11)/4+0.10   
     elif nuits <= 22:
         # Entre 15 et 22 nuits : progression linéaire de 0% à 20%
         reduction = 0.20
