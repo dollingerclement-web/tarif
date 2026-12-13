@@ -130,7 +130,13 @@ def calculer_tarif():
         reduction_totale =reduction_totale*0.9
         explications.append("Réduction Multi-familles : -10%")
         détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
-    
+        
+    # Réduction Durée Standard (7 à 15 jours)
+    if 7 <= nuits and nuits <= 15: and saison != "Hiver(du 21/11 au 21/03)":
+        reduction_totale =reduction_totale*0.9
+        explications.append("Réduction Séjour long (7-15 jours) : -10%")
+        détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
+        
     #plafond des réduction à 20%
     if reduction_totale<0.8 and saison == "Hiver(du 21/11 au 21/03)":
         reduction_totale=0.8
